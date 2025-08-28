@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora Produção Poda VL</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="calculadora-container">
+        <h1>Calculadora Produção Poda VL</h1>
+
+        <div class="form-group">
+            <label for="servico">Selecione o Serviço:</label>
+            <select id="servico">
+                </select>
+        </div>
+
+        <div class="form-group">
+            <label id="label-quantidade" for="quantidade">Quantidade:</label>
+            <input type="number" id="quantidade" placeholder="Digite a quantidade aqui...">
+        </div>
+
+        <button id="btn-calcular">Adicionar ao Cálculo</button>
+        <button id="btn-historico" class="btn-terciario">Ver Histórico</button>
+
+        <div class="resultado-area">
+            <h2>Cálculo Atual</h2>
+            <ul id="lista-calculos">
+                </ul>
+            <hr>
+            <div class="total">
+                <span>TOTAL ATUAL:</span>
+                <span id="valor-total">0.00000 US</span>
+            </div>
+            <div class="botoes-acao">
+                <button id="btn-salvar-calculo" class="btn-secundario">Salvar Cálculo</button>
+                <button id="btn-limpar">Limpar Tudo</button>
+            </div>
+        </div>
+
+        <div class="suporte-link">
+            <p>Dúvidas? <a href="https://wa.me/553399736554" target="_blank">Fale com o suporte no WhatsApp</a></p>
+        </div>
+    </main>
+
+    <div id="modal-historico" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h2>Histórico de Produção</h2>
+            <div class="periodo-navegacao">
+                <button id="btn-periodo-anterior">&lt; Período Anterior</button>
+                <span id="periodo-atual-label"></span>
+                <button id="btn-periodo-seguinte">Período Seguinte &gt;</button>
+            </div>
+            <div id="lista-historico">
+                </div>
+            <div class="total-historico">
+                <span>TOTAL DO PERÍODO:</span>
+                <span id="total-geral-historico">0.00000 US</span>
+            </div>
+            <div class="botoes-backup">
+                <button id="btn-exportar" class="btn-backup">Exportar Histórico (Backup)</button>
+                <button id="btn-importar" class="btn-backup">Importar Histórico (Restaurar)</button>
+                <input type="file" id="arquivo-importar" style="display: none;">
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
